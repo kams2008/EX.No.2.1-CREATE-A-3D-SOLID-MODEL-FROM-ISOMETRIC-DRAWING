@@ -11,66 +11,38 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE
+1.  Open Autodesk Fusion 360, select the Design workspace and create a new design.
+2.  Select the XY Plane and click on Create Sketch.
+3.  Using the Rectangle Tool, draw the main rectangular profile of the camera body.
 
- ### STEP-1:  Start the sketch command
+<img width="313" height="502" alt="Screenshot 2026-12-20 141543" src="https://github.com/user-attachments/assets/51fabecd-c9f7-49f3-b725-db74bf1d0e7a" />
 
-   Select Sketch > Create Sketch.
+4.  Apply the required dimensions to the rectangle using the Sketch Dimension tool.
+5.  Finish the sketch and use the Extrude (E) command to give the camera body the required thickness.
 
- ### STEP-2:  Select the Sketch Plane
-
-   Select the Front (XZ) Plane
-
-### STEP-3: Create a Rectangle 
-
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
-
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
-
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
-
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
-
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
+<img width="237" height="137" alt="Screenshot 2026-12-06 222121" src="https://github.com/user-attachments/assets/fad7fd16-af14-465e-b4f7-b8fe97c9c1a5" />
    
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
+6. Select the top face of the camera body and create a new sketch.
 
-## INPUT
-![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
+<img width="250" height="603" alt="image" src="https://github.com/user-attachments/assets/e9bc534e-9720-479b-a90e-3d81492229e8" />
+
+7. Use the Rectangle Tool to draw a small rectangular profile on the top-left portion of the camera.
+8.  Finish the sketch and use Extrude to create the small raised rectangular button.
+9.  On the same top face, create another sketch and draw a circular profile towards the right side using the Circle Tool.
+10. Use the Extrude command to create a raised circular button on the top of the camera.
+11. Select the front face of the camera body and create a new sketch.
+12. Draw a large circle at the centre-left portion of the front face using the Circle Tool.
+13. Finish the sketch and use Extrude to extend the circular profile outward, forming the camera lens.
+14. Create another sketch on the top surface and use the Line and Rectangle tools to design the raised sloping section of the camera, then apply Extrude to give it the required shape.
+15. Finally, inspect the completed camera model from different viewing angles, apply suitable appearance settings and save the design.
+
+### SKETCHES:
+
+<img width="467" height="438" alt="image" src="https://github.com/user-attachments/assets/fb731744-7a8d-47fb-affb-e528bddde343" />
 
 ## OUTPUT
+
+<img width="816" height="595" alt="image" src="https://github.com/user-attachments/assets/3471790d-f188-4d61-b561-9ce0e7578aac" />
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
